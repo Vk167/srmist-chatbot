@@ -1,0 +1,22 @@
+URL DISCOVERY STATISTICS
+============================================================
+
+Domain: www.srmist.edu.in
+Start URL: https://www.srmist.edu.in/
+Timestamp: 2025-11-19T13:29:19.814791
+Duration: 417.24 seconds
+Speed: 0.18 URLs/second
+
+COUNTS:
+  Internal URLs: 74
+  External URLs: 465
+  Failed URLs: 6
+  Total Discovered: 539
+
+DEPTH DISTRIBUTION:
+  Depth 0: 1 URLs
+  Depth 1: 23 URLs
+  Depth 2: 47 URLs
+  Depth 3: 3 URLs
+
+Maximum Depth: 3

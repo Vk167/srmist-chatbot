@@ -1,0 +1,435 @@
+{
+  "domain": "www.srmist.edu.in",
+  "start_url": "https://www.srmist.edu.in/",
+  "timestamp": "2025-11-19T13:29:19.814791",
+  "duration_seconds": 417.24,
+  "urls_per_second": 0.18,
+  "statistics": {
+    "total_internal_urls": 74,
+    "total_external_urls": 465,
+    "total_failed_urls": 6,
+    "total_discovered": 539,
+    "max_depth_reached": 3,
+    "urls_by_depth": {
+      "0": 1,
+      "1": 23,
+      "2": 47,
+      "3": 3
+    }
+  },
+  "urls": {
+    "internal": [
+      "https://www.srmist.edu.in/admission-india",
+      "https://www.srmist.edu.in/admission-india/agricultural-science",
+      "https://www.srmist.edu.in/admission-india/engineering",
+      "https://www.srmist.edu.in/admission-india/engineering/scholarships",
+      "https://www.srmist.edu.in/admission-india/hotel-and-catering-management",
+      "https://www.srmist.edu.in/admission-india/law",
+      "https://www.srmist.edu.in/admission-india/management",
+      "https://www.srmist.edu.in/admission-india/medicine-health-sciences",
+      "https://www.srmist.edu.in/admission-india/phd",
+      "https://www.srmist.edu.in/admission-india/science-and-humanities",
+      "https://www.srmist.edu.in/admission-international",
+      "https://www.srmist.edu.in/admission-international/agricultural-science",
+      "https://www.srmist.edu.in/admission-international/categories-of-international-students",
+      "https://www.srmist.edu.in/admission-international/engineering",
+      "https://www.srmist.edu.in/admission-international/hotel-and-catering-management",
+      "https://www.srmist.edu.in/admission-international/law",
+      "https://www.srmist.edu.in/admission-international/management",
+      "https://www.srmist.edu.in/admission-international/medicine-health-sciences",
+      "https://www.srmist.edu.in/admission-international/phd",
+      "https://www.srmist.edu.in/admission-international/scholarships",
+      "https://www.srmist.edu.in/admission-international/science-humanities",
+      "https://www.srmist.edu.in/admissions",
+      "https://www.srmist.edu.in/ir/international-admission-details",
+      "https://www.srmist.edu.in/srm-hostels",
+      "https://www.srmist.edu.in/srm-hostels/dining-eateries",
+      "https://www.srmist.edu.in/srm-hostels/hostel-for-men",
+      "https://www.srmist.edu.in/srm-hostels/hostel-for-women",
+      "https://www.srmist.edu.in/srm-hostels/international-hostel"
+    ],
+    "external": [
+     
+    ],
+    "failed": [
+      "https://www.srmist.edu.in/?page_id=12024",
+      "https://www.srmist.edu.in/?page_id=47562",
+      "https://www.srmist.edu.in/event-categories/international",
+      "https://www.srmist.edu.in/placements/dy.director.careercentre@srmist.edu.in",
+      "https://www.srmist.edu.in/placements/milestones",
+      "https://www.srmist.edu.in/placements/placement-activities"
+    ]
+  },
+  "metadata": {
+    "https://www.srmist.edu.in/": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 0
+    },
+    "https://www.srmist.edu.in/controller-of-examinations": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    "https://www.srmist.edu.in/admissions": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    "https://www.srmist.edu.in/events": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    "https://www.srmist.edu.in/placements": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    "https://www.srmist.edu.in/events/dprc": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    "https://www.srmist.edu.in/srm-hostels": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    "https://www.srmist.edu.in/srm-hostels/hostel-for-women": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    "https://www.srmist.edu.in/srm-hostels/hostel-for-men": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    "https://www.srmist.edu.in/srm-hostels/international-hostel": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    "https://www.srmist.edu.in/srm-hostels/dining-eateries": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    "https://www.srmist.edu.in/admission-international": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    "https://www.srmist.edu.in/ir/international-admission-details": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    "https://www.srmist.edu.in/event-categories/international": {
+      "status_code": 404,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    "https://www.srmist.edu.in/alumni-affairs": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    "https://www.srmist.edu.in/events/ichvhe-2025": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    "https://www.srmist.edu.in/events/srmcas-hackathon-25": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    "https://www.srmist.edu.in/events/national-conference-on-bivoltine-cocoon-production-technology": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    "https://www.srmist.edu.in/events/alumni-day-2025": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    "https://www.srmist.edu.in/admission-india": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    "https://www.srmist.edu.in/admission-india/engineering/scholarships": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    "https://www.srmist.edu.in/alumni-affairs/notable-alumni": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    "https://www.srmist.edu.in/?page_id=47562": {
+      "status_code": 404,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    "https://www.srmist.edu.in": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 1
+    },
+    "https://www.srmist.edu.in/?page_id=12024": {
+      "status_code": 404,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/controller-of-examinations/announcements": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/controller-of-examinations/examination-time-tables": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/controller-of-examinations/review-revaluation-retotalling-of-answer-scripts": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/controller-of-examinations/examination-instructions": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/controller-of-examinations/degree-certificate-photo-instructions-for-final-year-students": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/controller-of-examinations/rule-of-conversion-cgpa-into-percentage": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/events/21st-convocation": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/events/ghet-2026": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/events/5-days-advanced-workshop-on-scientific-machine-learning": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/events/qcross-2026": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/events/icdetmc-2026": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/events/icb-2026": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/events/national-conference-on-intelligent-electrical-systems-and-clean-technologies": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/events/icame-2026": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/events/icnwc-2026": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/events/international-green-energy-mobility-conference-2026": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/events/icdsbs-2026": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/events/raeeucci-2026": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/placements/catapulting-careers": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/placements/activities": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/placements/placement-statistics": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/placements/industry-collaborations": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/placements/meet-our-staff": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/placements/leadership-contact": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/placements/milestones": {
+      "status_code": 404,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/placements/placement-activities": {
+      "status_code": 404,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/srm-hostels/meet-our-staff": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/admission-international/scholarships": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/admission-international/categories-of-international-students": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/admission-india/engineering": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/admission-international/engineering": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/admission-international/medicine-health-sciences": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/admission-international/management": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/admission-international/science-humanities": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/admission-international/hotel-and-catering-management": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/admission-international/agricultural-science": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/admission-international/law": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/admission-international/phd": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/alumni-affairs/newsletter": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/admission-india/medicine-health-sciences": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/admission-india/management": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/admission-india/science-and-humanities": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/admission-india/hotel-and-catering-management": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/admission-india/agricultural-science": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/admission-india/law": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/admission-india/phd": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 2
+    },
+    "https://www.srmist.edu.in/examination-results-announced": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 3
+    },
+    "https://www.srmist.edu.in/examinations-results-declared-on-may-27-2022": {
+      "status_code": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 3
+    },
+    "https://www.srmist.edu.in/placements/dy.director.careercentre@srmist.edu.in": {
+      "status_code": 404,
+      "content_type": "text/html; charset=UTF-8",
+      "depth": 3
+    }
+  }
+}
